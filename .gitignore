@@ -6,4 +6,12 @@ __pycache__/
 
 2020_lar.txt
 2020_lar.zip
+2020_ts.txt.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+
+2020_lar.txt
+2020_lar.zip
 2020_ts.txt
